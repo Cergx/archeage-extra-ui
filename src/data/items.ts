@@ -771,6 +771,16 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
     { id: 55229, icon: 'https://archeagecodex.com/items/icon_item_4893.png', grade: 10, name: 'Свиток пробудившихся преданий' },
     { id: 8003135, icon: 'https://archeagecodex.com/items/icon_item_6043.png', grade: 12, name: 'Зачарованный свиток пробуждения предела' },
 
+    { id: 54455, icon: 'https://archeagecodex.com/items/icon_item_5683.png', grade: 1, name: 'Мешок для мусора дару' },
+
+    { id: 55227, icon: 'https://archeagecodex.com/items/icon_item_5822.png', grade: 4, name: 'Сундучок с монетами' },
+
+    { id: 54886, icon: 'https://archeagecodex.com/items/icon_item_5874.png', grade: 2, name: 'Резная кровать из заброшенного замка' },
+    { id: 54887, icon: 'https://archeagecodex.com/items/icon_item_5875.png', grade: 2, name: 'Обитый бархатом стул из заброшенного замка' },
+    { id: 54888, icon: 'https://archeagecodex.com/items/icon_item_5876.png', grade: 2, name: 'Обитая бархатом кушетка из заброшенного замка' },
+    { id: 54889, icon: 'https://archeagecodex.com/items/icon_item_5878.png', grade: 2, name: 'Музыкальная шкатулка «Последний лепесток»' },
+    { id: 54890, icon: 'https://archeagecodex.com/items/icon_item_5877.png', grade: 2, name: 'Резной столик из заброшенного замка' },
+
     { id: 1, icon: '', grade: 1, name: '' },
 ] as ItemBase[]).map(i => [i.id, i])) as Record<number, ItemBase>;
 
