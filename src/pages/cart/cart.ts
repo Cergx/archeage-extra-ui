@@ -151,9 +151,9 @@ export const inferGradeFromCartCampaign = (item: ItemBase, campaign: string): nu
 
 const getCartItemSearchName = (item: ItemBase): string => item.searchName?.trim() || item.name || '';
 
-/** Убирает конечное количество вида "(х30)", " (x3)" или "(× 5)". */
+/** Убирает конечное количество вида "(х30)", " (x3)", "(× 5)" или "(30 шт.)". */
 export const stripCountFromCartItemName = (itemName: string): string => (
-    normalizeCartItemName(itemName).replace(/\s*\(\s*[xх×]\s*\d+\s*\)\s*$/, '').trim()
+    normalizeCartItemName(itemName).replace(/\s*\(\s*(?:[xх×]\s*\d+|\d+\s*\u0448\u0442\.?)\s*\)\s*$/, '').trim()
 );
 
 const getCartItemNameVariants = (itemName: string): string[] => {
