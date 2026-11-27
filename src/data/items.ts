@@ -649,14 +649,15 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
 
     { id: 53522, icon: 'https://archeagecodex.com/items/quest/icon_item_quest169.png', grade: 2, name: 'Большой сундук Кириоса', bind: 2 },
     { id: 55367, icon: 'https://archeagecodex.com/items/icon_item_1482.png', grade: 9, name: 'Ларец со свитками пробуждения 3 ранга' },
-    { id: 8000926, icon: 'https://archeagecodex.com/items/icon_item_3368.png', grade: 1, name: '[1 день] Покровительство Сиоль' },
-    { id: 8000927, icon: 'https://archeagecodex.com/items/icon_item_3368.png', grade: 1, name: '[7 дней] Покровительство Сиоль' },
     { id: 51922, icon: 'https://archeagecodex.com/items/icon_item_4413.png', grade: 2, name: 'Корзинка с жетоном' },
     { id: 33382, icon: 'https://archeagecodex.com/items/icon_item_0843.png', grade: 1, name: 'Бутыль с имбирным напитком' },
     { id: 8003057, icon: 'https://archeagecodex.com/items/icon_item_6009.png', grade: 2, name: 'Мимолетное благословение предела' },
     { id: 55883, icon: 'https://archeagecodex.com/items/icon_item_6009.png', name: 'Благословение предела' },
 
+    { id: 49183, icon: 'https://archeagecodex.com/items/icon_item_4833.png', grade: 2, name: 'Премиум-подписка на 1 день' },
     { id: 49188, icon: 'https://archeagecodex.com/items/icon_item_4833.png', grade: 2, name: 'Премиум-подписка на 7 дней' },
+    { id: 8000926, icon: 'https://archeagecodex.com/items/icon_item_3368.png', grade: 1, name: '[1 день] Покровительство Сиоль' },
+    { id: 8000927, icon: 'https://archeagecodex.com/items/icon_item_3368.png', grade: 1, name: '[7 дней] Покровительство Сиоль' },
 
     { id: 52018, icon: 'https://archeagecodex.com/items/icon_item_1829.png', grade: 3, name: 'Рубиновый эликсир' },
     { id: 50914, icon: 'https://archeagecodex.com/items/icon_item_1829.png', grade: 8, name: 'Рубиновый эликсир' },
@@ -679,8 +680,6 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
     { id: 8002770, icon: 'https://archeagecodex.com/items/icon_item_5043.png', grade: 5, name: 'Окованный сталью ящик со скакуном' },
     { id: 8002771, icon: 'https://archeagecodex.com/items/icon_item_5043.png', grade: 5, name: 'Окованный сталью ящик с глайдером', bind: 2 },
     { id: 8002772, icon: 'https://archeagecodex.com/items/icon_item_5043.png', grade: 5, name: 'Окованный сталью ящик с боевым питомцем' },
-
-    { id: 54847, icon: 'https://archeagecodex.com/items/icon_item_5808.png', grade: 1, name: 'Глайдер «Метеоритное ядро»' },
 
     { id: 39363, icon: 'https://archeagecodex.com/items/icon_item_2275.png', grade: 1, name: 'Осенний Лоскутик' },
     { id: 34972, icon: 'https://archeagecodex.com/items/doll_pet_hm_001.png', grade: 1, name: 'Красные очки-сердечки' },
@@ -745,6 +744,7 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
     { id: 8000641, icon: 'https://archeagecodex.com/items/icon_item_2855.png', name: 'Призрачный единорог' },
 
     { id: 8001653, icon: 'https://archeagecodex.com/items/icon_item_2184.png', name: 'Хазирский жетон' },
+    { id: 8001358, icon: 'https://archeagecodex.com/items/icon_item_2185.png', name: 'Сельмаринский жетон' },
     { id: 47674, icon: 'https://archeagecodex.com/items/quest/icon_item_quest169.png', name: 'Запечатанная эссенция' },
 
     { id: 52908, icon: 'https://archeagecodex.com/items/icon_item_5313.png', grade: 2, name: 'Спецпроект: увитый плющом каменный особняк' },
@@ -764,8 +764,13 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
 
     { id: 44881, icon: 'https://archeagecodex.com/items/icon_item_3400.png', grade: 1, name: 'Глайдер «Феникс»' },
     { id: 46480, icon: 'https://archeagecodex.com/items/icon_item_3814.png', grade: 1, name: 'Глайдер «Черный феникс»' },
-    { id: 55917, icon: 'https://archeagecodex.com/items/icon_item_5970.png', grade: 1, name: 'Глайдер «Летучий корабль»' },
     { id: 52964, icon: 'https://archeagecodex.com/items/icon_item_5312.png', grade: 1, name: 'Глайдер «Серый кот»' },
+    { id: 54491, icon: 'https://archeagecodex.com/items/icon_item_5686.png', grade: 1, name: 'Глайдер-крылья «Век пара»' },
+    { id: 54847, icon: 'https://archeagecodex.com/items/icon_item_5808.png', grade: 1, name: 'Глайдер «Метеоритное ядро»' },
+    { id: 55403, icon: 'https://archeagecodex.com/items/icon_item_5968.png', grade: 1, name: 'Глайдер-крылья «Андельфский бомбардир» из вороненой стали' },
+    { id: 55917, icon: 'https://archeagecodex.com/items/icon_item_5970.png', grade: 1, name: 'Глайдер «Летучий корабль»' },
+    { id: 55987, icon: 'https://archeagecodex.com/items/icon_item_6027.png', grade: 1, name: 'Глайдер-крылья «Стеклянная стрекоза»' },
+    { id: 55977, icon: 'https://archeagecodex.com/items/icon_item_6024.png', grade: 1, name: 'Глайдер «Посох ледяного волшебника»' },
 
     { id: 55839, icon: 'https://archeagecodex.com/items/icon_item_3524.png', grade: 12, name: 'Руна «Эфе» эпохи Двенадцати' },
     { id: 55229, icon: 'https://archeagecodex.com/items/icon_item_4893.png', grade: 10, name: 'Свиток пробудившихся преданий' },
