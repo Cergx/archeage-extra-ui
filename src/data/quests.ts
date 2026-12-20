@@ -89,7 +89,7 @@ export const QUESTS = [
     { marathonId: [8390, 8946], id: 5062, title: "Бей мандрагору!", short: "" },
     { marathonId: [8392, 8948], id: 10514, title: "Эфенские сундучки со всякой всячиной I", short: "", veksel: 'north', locations: ["Бухта Китобоев", "Эфен'Хал"], slot: { item: ITEMS[43177], count: 7 } },
     { marathonId: [8394, 8950], id: 10515, title: "Эфенские сундучки со всякой всячиной II", short: "", veksel: 'north', locations: ["Бухта Китобоев", "Эфен'Хал"], slot: { item: ITEMS[43177], count: 20 } },
-    { marathonId: [8396, 8952], id: 7155, title: "Откровение Бездны", short: "Нагашар обычка" },
+    { marathonId: [8396, 8952], id: 7155, title: "Откровение Бездны", short: "Нагашар обыч/гер" },
     { marathonId: [8398, 8954], id: 9398, title: "Состязание союзов", short: "100 мобов на Пустоши Корвуса" },
     { marathonId: [8400, 8956], id: 7152, title: "Мемориальная доска (гер.)", short: "" },
     { marathonId: [8402, 8958], id: 9102, title: "Стокнижное чудище", short: "Библа, голем" },

@@ -786,6 +786,26 @@ export const ITEMS: Record<number, ItemBase> = Object.fromEntries(([
     { id: 54889, icon: 'https://archeagecodex.com/items/icon_item_5878.png', grade: 2, name: 'Музыкальная шкатулка «Последний лепесток»' },
     { id: 54890, icon: 'https://archeagecodex.com/items/icon_item_5877.png', grade: 2, name: 'Резной столик из заброшенного замка' },
 
+    { id: 51963, icon: 'https://archeagecodex.com/items/icon_item_5185.png', grade: 1, name: 'Квадратная оранжевая подушка с кружевом' },
+    { id: 51964, icon: 'https://archeagecodex.com/items/icon_item_5186.png', grade: 1, name: 'Квадратная подушка в оранжевую полоску' },
+    { id: 51965, icon: 'https://archeagecodex.com/items/icon_item_5187.png', grade: 1, name: 'Квадратная желтая подушка с кружевом' },
+    { id: 51966, icon: 'https://archeagecodex.com/items/icon_item_5189.png', grade: 1, name: 'Круглая розовая подушка' },
+    { id: 51967, icon: 'https://archeagecodex.com/items/icon_item_5188.png', grade: 1, name: 'Круглая подушка с кружевом' },
+
+    { id: 52132, icon: 'https://archeagecodex.com/items/icon_item_5395.png', grade: 1, name: 'Трехуровневая подставка для бочек с вином' },
+    { id: 49751, icon: 'https://archeagecodex.com/items/icon_item_4943.png', grade: 4, name: 'Снежный шар «Морозное утро»' },
+    { id: 31788, icon: 'https://archeagecodex.com/items/costume_hm/nu_m_hm_cloth551.png', grade: 3, name: 'Шапка дедушки Олло' },
+    { id: 51919, icon: 'https://archeagecodex.com/items/icon_item_5220.png', grade: 2, name: 'Декоративная композиция «Край радуги»' },
+
+    { id: 47941, icon: 'https://archeagecodex.com/items/x_mas_gift.png', grade: 10, name: 'Сундук с оружием Библиотеки Эрнарда' },
+
+    { id: 8002072, icon: 'https://archeagecodex.com/items/icon_item_3282.png', grade: 2, name: 'Сундук с рамианским оружием' },
+    { id: 8002073, icon: 'https://archeagecodex.com/items/icon_item_3282.png', grade: 2, name: 'Сундук с рамианскими доспехами' },
+
+    { id: 35293, icon: 'https://archeagecodex.com/items/icon_item_1640.png', grade: 5, name: 'Комплект иферийских кожаных доспехов' },
+    { id: 35294, icon: 'https://archeagecodex.com/items/icon_item_1639.png', grade: 5, name: 'Комплект иферийских матерчатых доспехов' },
+    { id: 35295, icon: 'https://archeagecodex.com/items/icon_item_1641.png', grade: 5, name: 'Комплект иферийских латных доспехов' },
+
     { id: 1, icon: '', grade: 1, name: '' },
 ] as ItemBase[]).map(i => [i.id, i])) as Record<number, ItemBase>;
 
